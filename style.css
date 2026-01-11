@@ -1,0 +1,208 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+header{
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+nav ul{
+    list-style: none;
+    align-items: center;
+    display: flex;
+    gap: 50px;
+}
+nav ul li a{
+    text-decoration: none;
+    color:black;
+    font-weight: 600;
+}
+.btn{
+    background-color: inherit;
+    border: none;
+    color: black;
+}
+.ii{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.t{
+    width: 150px;
+    height: 50px;
+    border-radius: 50px;
+    color: white;
+    background: linear-gradient(62.05deg, #2600FC 0%, #FF00EA 100%);
+    border: none;
+
+}
+.div{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+.divv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+}
+ span{
+    color: #2600FC;
+}
+.vv h2{
+    text-align: center;
+}
+.cards{
+    display: flex;
+    gap: 40px;
+   padding: 20px;
+}
+.d{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.caedf{
+    width: 277.5px;
+    height: 350.5899963378906px;
+    border-width: 1px;
+    padding-top: 49px;
+    padding-right: 33px;
+    padding-bottom: 48.99px;
+    padding-left: 33px;
+    gap: 34px;
+    border-radius: 24px;
+    border: 1px solid blue;
+    text-align: center;
+}
+.caedf p{
+    margin: 30px;
+}
+.cardde{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.caedf img{
+    width: 50px;
+    height: 50px;
+    padding-top: 3.13px;
+    padding-right: 6.25px;
+    padding-bottom: 6.25px;
+    display: flex;
+}
+.p{
+    padding: 60px;
+}
+.vff{
+    display: flex;
+    align-items: center;
+}
+.yozuv{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+}
+.diver{
+    display: flex;
+    align-items: center;
+}
+.yoz{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cardsd{
+    padding: 60px;
+    text-align: center;
+    border: 1px solid #2600FC;
+}
+.btne{
+    width: 123px;
+    height: 47px;
+    border-radius: 50px;
+    border: none;
+    background: linear-gradient(50.62deg, #2600FC 0%, #FF00EA 100%);
+    color: white;
+
+}
+input{
+    width: 376px;
+    height: 47px;
+    border-radius: 20px;
+    border: none;
+    background-color: #83838340;
+    color: blue;
+}
+.man{
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+.otaa{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.mo{
+    border: 1px solid #2600FC;
+    width: 368px;
+    height: 459px;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.m{
+    margin: 20px;
+}
+.rasmlar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bac{
+    background-image: url("./img/div.cta-bg.png");
+    width: 1920px;
+    height: 633px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.fon{
+    font-size: 40px;
+}
+.nom{
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.patsan {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.divv{
+    display: flex;
+    justify-content: space-between;
+}
